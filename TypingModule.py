@@ -1,10 +1,10 @@
-from pydantic import BaseModel  # , EmailStr
+from pydantic import BaseModel, EmailStr
 from typing import Optional
 
 
 class User(BaseModel):
     age: int
-    # email: EmailStr
+    email: EmailStr
     is_active: bool
     nickname: Optional[str] = None
 
@@ -12,7 +12,7 @@ class User(BaseModel):
 # Pydantic automatically validates and converts data
 user_data = {
     "age": "25",  # String gets converted to int
-    # "email": "john@example.com",
+    "email": "john@example.com",
     "is_active": "true",  # String gets converted to bool
 }
 
